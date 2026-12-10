@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3500&pause=1200&color=7C6FF6&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Tanisha+Choudhary+%F0%9F%91%8B;Applied+ML+%26+Computer+Vision;Scientific+ML+researcher+in+the+making" alt="Hey there, I'm Tanisha Choudhary" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3500&pause=1200&color=7C6FF6&center=true&vCenter=true&width=600&repeat=true&lines=Hey%2C+I'm+Tanisha+Choudhary+%F0%9F%91%8B" alt="Hey, I'm Tanisha Choudhary" />
 
 **CSE '28 @ BIT Mesra** · Applied ML & Computer Vision · Research Intern [@ IIIT Hyderabad](#-experience) · Head [@ E-Cell BIT Mesra](#-leadership--achievements)
 
