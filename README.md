@@ -153,16 +153,15 @@ tanisha = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tannuuuu&show_icons=true&hide_border=true&theme=transparent&title_color=7C6FF6&icon_color=7C6FF6&text_color=8B949E&rank_icon=github&include_all_commits=true" alt="Tanisha's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tannuuuu&layout=compact&hide_border=true&theme=transparent&title_color=7C6FF6&text_color=8B949E&langs_count=6" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tannuuuu&theme=github_dark" alt="Tanisha's GitHub profile summary" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tannuuuu&theme=github_dark" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tannuuuu&theme=github_dark" alt="Repos per language" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tannuuuu&theme=github_dark" alt="Most commit language" />
 
 <img src="https://streak-stats.demolab.com?user=Tannuuuu&hide_border=true&background=00000000&ring=7C6FF6&fire=7C6FF6&currStreakLabel=7C6FF6&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E&stroke=30363D" alt="GitHub streak" />
 
 </div>
-
-### 📈 Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tannuuuu&bg_color=00000000&color=8B949E&line=7C6FF6&point=7C6FF6&area=true&area_color=7C6FF6&hide_border=true" alt="Tanisha's contribution graph" />
 
 <div align="center">
 
