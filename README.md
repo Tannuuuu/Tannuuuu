@@ -87,7 +87,7 @@ tanisha = {
 
 ## 💼 Experience
 
-**🔬 Research Intern, Scientific Machine Learning — CCNSB Lab, IIIT Hyderabad** <sub>Mar 2026 – Jul 2026 · Advisor: Prof. Chittaranjan Hens</sub>
+**🔬 Research Intern, Scientific Machine Learning — CCNSB Lab, IIIT Hyderabad** <sub>Mar 2026 – Jul 2026</sub>
 - Implemented **SINDy** (sparse symbolic regression) with PySINDy, NumPy and SciPy to recover the governing differential equations of epidemic spread from noisy time-series data.
 - Stress-tested equation recovery across a grid of noise levels and sampling rates to map where the true model terms are reliably recovered.
 - Benchmarked neural-network forecasters against the recovered equation models, quantifying the trade-off between forecast accuracy and interpretability.
