@@ -98,13 +98,15 @@ tanisha = {
 
 **Languages**
 
+<p>
 <img src="https://skillicons.dev/icons?i=python,cpp,ts,java&theme=dark" alt="Python, C++, TypeScript, Java" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
 **AI & ML**
 
+<p>
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" alt="PyTorch, scikit-learn, OpenCV" />
-
 <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=microsoft&logoColor=white" alt="LightGBM" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
@@ -113,22 +115,25 @@ tanisha = {
 <img src="https://img.shields.io/badge/LLM%20APIs-412991?style=flat-square&logo=openai&logoColor=white" alt="LLM APIs" />
 <img src="https://img.shields.io/badge/Prompt%20Engineering-4A5568?style=flat-square" alt="Prompt engineering" />
 <img src="https://img.shields.io/badge/LLM%20Evaluation-4A5568?style=flat-square" alt="LLM evaluation" />
+</p>
 
 **Backend & Web**
 
+<p>
 <img src="https://skillicons.dev/icons?i=fastapi,flask,nextjs,react,postgres&theme=dark" alt="FastAPI, Flask, Next.js, React, PostgreSQL" />
-
 <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 <img src="https://img.shields.io/badge/REST%20APIs-4A5568?style=flat-square" alt="REST APIs" />
+</p>
 
 **Tools**
 
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" alt="Git, GitHub, Docker, VS Code" />
-
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
 <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
 
 ---
 
