@@ -7,7 +7,7 @@
 <a href="https://github.com/Tannuuuu"><img src="https://img.shields.io/badge/@Tannuuuu-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:tanisha090405@gmail.com"><img src="https://img.shields.io/badge/tanisha090405@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/tanisha303/"><img src="https://img.shields.io/badge/tanisha303-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://tannuuuu.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://tanishachoudhary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <img src="https://komarev.com/ghpvc/?username=Tannuuuu&style=flat-square&color=7C6FF6&label=Profile+views" alt="Profile views" />
 
 </div>
