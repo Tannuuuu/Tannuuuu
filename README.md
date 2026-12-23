@@ -16,15 +16,7 @@
 
 ### 🌱 About me
 
-```python
-tanisha = {
-    "studying":    "B.Tech CSE @ BIT Mesra (2024 – 2028) · CGPA 8.1",
-    "researching": "Equation discovery for epidemic dynamics (SINDy vs neural forecasters)",
-    "building":    "Computer vision & ML systems that turn raw data into decisions",
-    "cares_about": ["leakage-free evaluation", "interpretable models", "LLM evals"],
-    "open_to":     ["research collaborations", "ML / CV internships", "hackathons"],
-}
-```
+I am a Computer Science undergrad getting my hands on building computer vision and machine learning systems that turn raw data into useful decisions. I care about interpretable models and honest, leakage-free evaluation, and I am open to research collaborations, ML / CV internships and hackathons.
 
 <p>
 <img src="https://img.shields.io/badge/Focus-Computer%20Vision-7C6FF6?style=flat-square" />
