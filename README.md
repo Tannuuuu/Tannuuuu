@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3500&pause=1200&color=7C6FF6&center=true&vCenter=true&width=600&repeat=true&lines=Hey%2C+I'm+Tanisha+Choudhary+%F0%9F%91%8B" alt="Hey, I'm Tanisha Choudhary" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3500&pause=1200&color=7C6FF6&center=true&vCenter=true&width=600&repeat=true&lines=Hey%2C+I'm+Tanisha+Choudhary" alt="Hey, I'm Tanisha Choudhary" />
 
-**CSE '28 @ BIT Mesra** · Applied ML & Computer Vision · Research Intern [@ IIIT Hyderabad](#-experience) · Head [@ E-Cell BIT Mesra](#-leadership--achievements)
+**CSE '28 @ BIT Mesra** · Applied ML & Computer Vision · Research Intern [@ IIIT Hyderabad](#experience) · Head [@ E-Cell BIT Mesra](#leadership--achievements)
 
 <a href="https://github.com/Tannuuuu"><img src="https://img.shields.io/badge/@Tannuuuu-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:tanisha090405@gmail.com"><img src="https://img.shields.io/badge/tanisha090405@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/tanisha303/"><img src="https://img.shields.io/badge/tanisha303-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/tanisha303/"><img src="https://img.shields.io/badge/tanisha303-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjggMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyOHpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
 <a href="https://tanishachoudhary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <img src="https://komarev.com/ghpvc/?username=Tannuuuu&style=flat-square&color=7C6FF6&label=Profile+views" alt="Profile views" />
 
@@ -14,7 +14,7 @@
 
 ---
 
-### 🌱 About me
+### About me
 
 I am a Computer Science undergrad getting my hands on building computer vision and machine learning systems that turn raw data into useful decisions. I care about interpretable models and honest, leakage-free evaluation, and I am open to research collaborations, ML / CV internships and hackathons.
 
@@ -28,11 +28,11 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ---
 
-## 🛠️ Works
+## Works
 
-### ⭐ Featured Projects
+### Featured Projects
 
-#### 🌫️ [VaayuNetra](https://github.com/Tannuuuu/VaayuNetra_Authority) — Hyper-Local Pollution Event Detection
+#### [VaayuNetra](https://github.com/Tannuuuu/VaayuNetra_Authority) — Hyper-Local Pollution Event Detection
 <sub>[Authority app](https://github.com/Tannuuuu/VaayuNetra_Authority) · [Citizen client](https://github.com/Tannuuuu/VaayuNetra_Client) · [Live dashboard](https://vaayunetra-authority.onrender.com/dashboard) · 🥈 **2nd Place, GDG HackQuest** (24-hour hackathon, 700+ registrants)</sub>
 
 - Fuses **5 data streams** (citizen photo reports, IoT sensors, CPCB stations, NASA FIRMS / Sentinel-5P satellite data, live weather) into geo-tagged, confidence-scored pollution events.
@@ -41,7 +41,7 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 `Python` · `FastAPI` · `PostgreSQL/PostGIS` · `React` · `TypeScript` · `Flutter` · `Docker`
 
-#### 🥭 [KalFresh](https://github.com/Tannuuuu/KalFresh_NorthSouth) — Shelf-Life Prediction from Produce Images
+#### [KalFresh](https://github.com/Tannuuuu/KalFresh_NorthSouth) — Shelf-Life Prediction from Produce Images
 <sub>[Live demo](https://kalfresh-northsouthgit.streamlit.app/) · IIT Bombay Computer Vision AI Hackathon</sub>
 
 - Image-to-decision pipeline over **13.6k images**: segmentation + 38 colour, texture and spectral features feeding a multi-task LightGBM model for ripeness, shelf life and quality.
@@ -50,14 +50,14 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 `Python` · `OpenCV` · `LightGBM` · `Pandas` · `Streamlit`
 
-#### ✍️ [Scriptify](https://github.com/Tannuuuu/Scriptify) — Handwriting-to-Audio Accessibility Tool
+#### [Scriptify](https://github.com/Tannuuuu/Scriptify) — Handwriting-to-Audio Accessibility Tool
 
 - End-to-end pipeline that turns photos of handwritten notes into natural speech with **< 5% word error rate**, tuned on 300+ pages of handwritten academic notes.
 - Optimised the 4-stage pipeline (upload → OCR → text clean-up → speech synthesis) to **< 2 s per page**.
 
 `Python` · `PyTorch` · `Google Vision OCR` · `OpenAI API` · `gTTS` · `Flask`
 
-### 🧩 More Projects
+### More Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -67,7 +67,7 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 | **FlowAI** | Adaptive traffic-signal control for Smart India Hackathon 2025 (Govt. of Odisha): congestion prediction and emergency-vehicle prioritisation. Qualified for the SIH 2025 regional round. | OpenCV, ML |
 | **[Po_generator](https://github.com/Tannuuuu/Po_generator)** | Turns a messy order spreadsheet into vendor-wise Purchase Orders with totals and tax, flags orders past turnaround time, and bundles everything into one ZIP. | Python, Pandas, OpenPyXL, Streamlit |
 
-### 🤝 Open Source
+### Open Source
 
 **[DevTrack](https://github.com/Tannuuuu/devtrack)** — developer productivity dashboard · PR #4511 (merged) · Issue #4509
 - Found and reported a bug where the AI Mentor and Personality Report prompts passed `(unknown)` placeholders as real repo names, making the LLM hallucinate advice about non-existent repos.
@@ -77,16 +77,16 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ---
 
-## 💼 Experience
+## Experience
 
-**🔬 Research Intern, Scientific Machine Learning — CCNSB Lab, IIIT Hyderabad** <sub>Mar 2026 – Jul 2026</sub>
+**Research Intern, Scientific Machine Learning — CCNSB Lab, IIIT Hyderabad** <sub>Mar 2026 – Jul 2026</sub>
 - Implemented **SINDy** (sparse symbolic regression) with PySINDy, NumPy and SciPy to recover the governing differential equations of epidemic spread from noisy time-series data.
 - Stress-tested equation recovery across a grid of noise levels and sampling rates to map where the true model terms are reliably recovered.
 - Benchmarked neural-network forecasters against the recovered equation models, quantifying the trade-off between forecast accuracy and interpretability.
 
 ---
 
-## 🧰 Skills
+## Skills
 
 **Languages**
 
@@ -129,7 +129,7 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ---
 
-## 🏆 Leadership & Achievements
+## Leadership & Achievements
 
 - 🥈 **2nd Place, HackQuest by Google Developer Groups** — 24-hour hackathon, 700+ registrants
 - 🇮🇳 **National Semi-Finalist, Flipkart GRiD 8.0** — national engineering challenge
@@ -138,7 +138,7 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ---
 
-## 🎓 Education
+## Education
 
 - **B.I.T Mesra** — B.Tech, Computer Science & Engineering <sub>(2024 – 2028)</sub> · CGPA 8.1
   <sub>Coursework: DSA · OOP · DBMS · Operating Systems · Computer Networks · Linear Algebra</sub>
@@ -146,7 +146,7 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ---
 
-## 📊 GitHub at a glance
+## GitHub at a glance
 
 <div align="center">
 
