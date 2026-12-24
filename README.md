@@ -139,13 +139,6 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ---
 
-## Education
-
-- **B.I.T Mesra** — B.Tech, Computer Science & Engineering (2024 – 2028) · CGPA 8.1<br>Coursework: DSA · OOP · DBMS · Operating Systems · Computer Networks · Linear Algebra
-- **Class XII (ISC)** — 85.2% (2023)
-
----
-
 ## GitHub at a glance
 
 <div align="center">
