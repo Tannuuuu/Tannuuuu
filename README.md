@@ -132,6 +132,7 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 ## Leadership & Achievements
 
 - **2nd Place, HackQuest by Google Developer Groups** — 24-hour hackathon, 700+ registrants
+- **Finalist, Everseen × IIT Bombay Computer Vision Hackathon** — KalFresh
 - **National Semi-Finalist, Flipkart GRiD 8.0** — national engineering challenge
 - **SIH 2025 Regional Round** — FlowAI
 - **Head, E-Cell BIT Mesra** <sub>(Jan 2026 – Present)</sub> — lead a 30-member team for E-Summit (5,000+ attendees)
