@@ -52,11 +52,22 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 ### Open Source
 
-**[DevTrack](https://github.com/Tannuuuu/devtrack)** — developer productivity dashboard · PR #4511 (merged) · Issue #4509
+**[Glowfin](https://github.com/glowfin-dev/Glowfin)** — local-first RAG engine for codebases · [PR #183](https://github.com/glowfin-dev/Glowfin/pull/183) (merged)
+- Fixed CLI output that split long GitHub links and broke Mermaid diagrams; diagrams, guides and piped tables now print whole, so scripts can read them.
+- Escaped backticked Kotlin function names in diagrams and added regression tests (11 files, +100/−9).
+
+`Python` · `Rich` · `Mermaid` · `pytest`
+
+**[DevTrack](https://github.com/Priyanshu-byte-coder/devtrack)** — developer productivity dashboard · [PR #4511](https://github.com/Priyanshu-byte-coder/devtrack/pull/4511), [PR #5321](https://github.com/Priyanshu-byte-coder/devtrack/pull/5321) (merged) · [Issue #4509](https://github.com/Priyanshu-byte-coder/devtrack/issues/4509)
 - Found and reported a bug where the AI Mentor and Personality Report prompts passed `(unknown)` placeholders as real repo names, making the LLM hallucinate advice about non-existent repos.
 - Fixed the prompt builders, 2 API routes and the fallback report; extended the **LLM eval grader** to catch hallucinated repo names; added unit tests (9 files, +95/−11).
+- Replaced hard-coded colours with theme tokens in the Consistency Score, Coding Activity Insights and AI Mentor widgets, so they follow the selected theme.
 
 `TypeScript` · `Next.js` · `LLM prompts & evals` · `Vitest`
+
+**In review**
+- **[holidays](https://github.com/vacanza/holidays)** · [PR #4683](https://github.com/vacanza/holidays/pull/4683) (open) — adds missing Jharkhand holidays and corrects 2026–2027 dates using the official state notifications. `Python`
+- **[pgRouting](https://github.com/pgRouting/pgrouting)** · [PR #3239](https://github.com/pgRouting/pgrouting/pull/3239) (open) — enables a clang-tidy vararg check and fixes its 8 warnings in the vehicle data fetcher. `C++`
 
 ---
 
