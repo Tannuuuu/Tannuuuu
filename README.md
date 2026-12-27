@@ -50,23 +50,6 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 
 `Python` · `OpenCV` · `LightGBM` · `Pandas` · `Streamlit`
 
-#### [Scriptify](https://github.com/Tannuuuu/Scriptify) — Handwriting-to-Audio Accessibility Tool
-
-- End-to-end pipeline that turns photos of handwritten notes into natural speech with **< 5% word error rate**, tuned on 300+ pages of handwritten academic notes.
-- Optimised the 4-stage pipeline (upload → OCR → text clean-up → speech synthesis) to **< 2 s per page**.
-
-`Python` · `PyTorch` · `Google Vision OCR` · `OpenAI API` · `gTTS` · `Flask`
-
-### More Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **MVR-EEG** (B.Tech minor project) | Autism classification from EEG. Audited 367 raw recordings, caught and fixed two silent data flaws, and benchmarked 12 models up to graph attention networks; best reached **0.80 ROC-AUC** under leakage-free subject-wise CV. | Python, SciPy, scikit-learn, Riemannian geometry, GCN / GAT |
-| **[RiskLens](https://github.com/Tannuuuu/RiskLens)** | Real-time transaction fraud detection. An Isolation Forest scores every transaction, threshold crossings raise severity-ranked alerts, and a model page retrains and tracks precision, recall, F1 and AUC-ROC across versions. | FastAPI, PostgreSQL, React, Docker |
-| **[Alzera](https://github.com/Tannuuuu/Alzera)** | Clinical decision-support prototype that prioritises patients for progressive diagnostic evaluation: longitudinal risk trajectories, explainable factors, and clinician accept/override controls with a full audit trail. Synthetic data only. | Next.js 14, TypeScript, FastAPI |
-| **FlowAI** | Adaptive traffic-signal control for Smart India Hackathon 2025 (Govt. of Odisha): congestion prediction and emergency-vehicle prioritisation. Qualified for the SIH 2025 regional round. | OpenCV, ML |
-| **[Po_generator](https://github.com/Tannuuuu/Po_generator)** | Turns a messy order spreadsheet into vendor-wise Purchase Orders with totals and tax, flags orders past turnaround time, and bundles everything into one ZIP. | Python, Pandas, OpenPyXL, Streamlit |
-
 ### Open Source
 
 **[DevTrack](https://github.com/Tannuuuu/devtrack)** — developer productivity dashboard · PR #4511 (merged) · Issue #4509
@@ -134,7 +117,6 @@ I am a Computer Science undergrad getting my hands on building computer vision a
 - **2nd Place, HackQuest by Google Developer Groups** — 24-hour hackathon, 700+ registrants
 - **Finalist, Everseen × IIT Bombay Computer Vision Hackathon** — KalFresh
 - **National Semi-Finalist, Flipkart GRiD 8.0** — national engineering challenge
-- **SIH 2025 Regional Round** — FlowAI
 - **Design Head & Core Associate, E-Cell BIT Mesra** (Jan 2026 – Present) — lead a 30-member team for E-Summit (5,000+ attendees)
 
 ---
